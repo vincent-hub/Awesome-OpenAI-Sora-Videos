@@ -200,3 +200,5 @@ https://cdn.openai.com/sora/videos/dogs-downtown.mp4
 
 https://cdn.openai.com/sora/videos/photoreal-train.mp4
 
+
+| [APITokens 算力中转站](https://v1.apitokens.market) | https://v1.apitokens.market/v1 | 兼容 Cursor/Cline/Cherry Studio/LobeChat，按量计费不过期，支持加密充值 | [实时监控](https://github.com/giorggios/apitokens-status) |
